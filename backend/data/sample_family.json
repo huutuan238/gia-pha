@@ -1,0 +1,871 @@
+[
+  {
+    "id": "root_001",
+    "data": {
+      "fullName": "Lê Minh Minh",
+      "gender": "M",
+      "hometown": "Huế",
+      "currentAddress": "TP. Hồ Chí Minh",
+      "education": "Trung học cơ sở",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "ext_002"
+      ]
+    }
+  },
+  {
+    "id": "ext_002",
+    "data": {
+      "fullName": "Bùi Văn Linh",
+      "gender": "F",
+      "hometown": "Hải Phòng",
+      "currentAddress": "Đà Nẵng",
+      "education": "Trung học phổ thông",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "root_001"
+      ]
+    }
+  },
+  {
+    "id": "c_003",
+    "data": {
+      "fullName": "Lê Minh Yến",
+      "gender": "F",
+      "hometown": "Hải Phòng",
+      "currentAddress": "Huế",
+      "education": "Tiểu học",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "root_001",
+        "ext_002"
+      ],
+      "spouses": [
+        "ext_004"
+      ]
+    }
+  },
+  {
+    "id": "ext_004",
+    "data": {
+      "fullName": "Trần Thị Dũng",
+      "gender": "M",
+      "hometown": "Thái Bình",
+      "currentAddress": "Nam Định",
+      "education": "Trung học cơ sở",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_003"
+      ]
+    }
+  },
+  {
+    "id": "c_005",
+    "data": {
+      "fullName": "Lê Minh Linh",
+      "gender": "F",
+      "hometown": "Huế",
+      "currentAddress": "Huế",
+      "education": "Cao đẳng",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 2
+    },
+    "rels": {
+      "parents": [
+        "root_001",
+        "ext_002"
+      ],
+      "spouses": [
+        "ext_006"
+      ]
+    }
+  },
+  {
+    "id": "ext_006",
+    "data": {
+      "fullName": "Hoàng Thị Long",
+      "gender": "M",
+      "hometown": "TP. Hồ Chí Minh",
+      "currentAddress": "TP. Hồ Chí Minh",
+      "education": "Tiểu học",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_005"
+      ]
+    }
+  },
+  {
+    "id": "c_007",
+    "data": {
+      "fullName": "Lê Ngọc Phương",
+      "gender": "F",
+      "hometown": "Hải Phòng",
+      "currentAddress": "Đà Nẵng",
+      "education": "Đại học",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "ext_004",
+        "c_003"
+      ],
+      "spouses": [
+        "ext_008"
+      ]
+    }
+  },
+  {
+    "id": "ext_008",
+    "data": {
+      "fullName": "Hoàng Hữu Phong",
+      "gender": "M",
+      "hometown": "TP. Hồ Chí Minh",
+      "currentAddress": "Nam Định",
+      "education": "Thạc sĩ",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_007"
+      ]
+    }
+  },
+  {
+    "id": "c_009",
+    "data": {
+      "fullName": "Lê Quốc Lan",
+      "gender": "F",
+      "hometown": "Nam Định",
+      "currentAddress": "Huế",
+      "education": "Cao đẳng",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 2
+    },
+    "rels": {
+      "parents": [
+        "ext_004",
+        "c_003"
+      ],
+      "spouses": [
+        "ext_010"
+      ]
+    }
+  },
+  {
+    "id": "ext_010",
+    "data": {
+      "fullName": "Phạm Ngọc Minh",
+      "gender": "M",
+      "hometown": "Đà Nẵng",
+      "currentAddress": "Nam Định",
+      "education": "Trung học phổ thông",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_009"
+      ]
+    }
+  },
+  {
+    "id": "c_011",
+    "data": {
+      "fullName": "Lê Ngọc Trang",
+      "gender": "F",
+      "hometown": "TP. Hồ Chí Minh",
+      "currentAddress": "Hà Nội",
+      "education": "Thạc sĩ",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "ext_006",
+        "c_005"
+      ],
+      "spouses": [
+        "ext_012"
+      ]
+    }
+  },
+  {
+    "id": "ext_012",
+    "data": {
+      "fullName": "Võ Hữu Thành",
+      "gender": "M",
+      "hometown": "Đà Nẵng",
+      "currentAddress": "Thái Bình",
+      "education": "Đại học",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_011"
+      ]
+    }
+  },
+  {
+    "id": "c_013",
+    "data": {
+      "fullName": "Lê Quốc Hoa",
+      "gender": "F",
+      "hometown": "Hà Nội",
+      "currentAddress": "Nam Định",
+      "education": "Trung học cơ sở",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 2
+    },
+    "rels": {
+      "parents": [
+        "ext_006",
+        "c_005"
+      ],
+      "spouses": [
+        "ext_014"
+      ]
+    }
+  },
+  {
+    "id": "ext_014",
+    "data": {
+      "fullName": "Trần Minh Đức",
+      "gender": "M",
+      "hometown": "Thái Bình",
+      "currentAddress": "Đà Nẵng",
+      "education": "Trung học cơ sở",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_013"
+      ]
+    }
+  },
+  {
+    "id": "c_015",
+    "data": {
+      "fullName": "Lê Hữu Thu",
+      "gender": "F",
+      "hometown": "Hải Phòng",
+      "currentAddress": "Hà Nội",
+      "education": "Cao đẳng",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "ext_008",
+        "c_007"
+      ],
+      "spouses": [
+        "ext_016"
+      ]
+    }
+  },
+  {
+    "id": "ext_016",
+    "data": {
+      "fullName": "Hoàng Minh Minh",
+      "gender": "M",
+      "hometown": "TP. Hồ Chí Minh",
+      "currentAddress": "TP. Hồ Chí Minh",
+      "education": "Thạc sĩ",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_015"
+      ]
+    }
+  },
+  {
+    "id": "c_017",
+    "data": {
+      "fullName": "Lê Văn Quang",
+      "gender": "M",
+      "hometown": "Hà Nội",
+      "currentAddress": "Hải Phòng",
+      "education": "",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 2
+    },
+    "rels": {
+      "parents": [
+        "ext_008",
+        "c_007"
+      ],
+      "spouses": [
+        "ext_018"
+      ]
+    }
+  },
+  {
+    "id": "ext_018",
+    "data": {
+      "fullName": "Phạm Văn Phương",
+      "gender": "F",
+      "hometown": "Hà Nội",
+      "currentAddress": "Thái Bình",
+      "education": "Thạc sĩ",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_017"
+      ]
+    }
+  },
+  {
+    "id": "c_019",
+    "data": {
+      "fullName": "Lê Minh Hùng",
+      "gender": "M",
+      "hometown": "Nam Định",
+      "currentAddress": "Huế",
+      "education": "Thạc sĩ",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 3
+    },
+    "rels": {
+      "parents": [
+        "ext_008",
+        "c_007"
+      ],
+      "spouses": [
+        "ext_020"
+      ]
+    }
+  },
+  {
+    "id": "ext_020",
+    "data": {
+      "fullName": "Vũ Quốc Vy",
+      "gender": "F",
+      "hometown": "Huế",
+      "currentAddress": "Huế",
+      "education": "Đại học",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_019"
+      ]
+    }
+  },
+  {
+    "id": "c_021",
+    "data": {
+      "fullName": "Lê Ngọc Yến",
+      "gender": "F",
+      "hometown": "Huế",
+      "currentAddress": "Đà Nẵng",
+      "education": "",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "ext_010",
+        "c_009"
+      ],
+      "spouses": [
+        "ext_022"
+      ]
+    }
+  },
+  {
+    "id": "ext_022",
+    "data": {
+      "fullName": "Phạm Thị Đức",
+      "gender": "M",
+      "hometown": "Hải Phòng",
+      "currentAddress": "Hải Phòng",
+      "education": "",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_021"
+      ]
+    }
+  },
+  {
+    "id": "c_023",
+    "data": {
+      "fullName": "Lê Hữu Long",
+      "gender": "M",
+      "hometown": "Hà Nội",
+      "currentAddress": "Hải Phòng",
+      "education": "Thạc sĩ",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 2
+    },
+    "rels": {
+      "parents": [
+        "ext_010",
+        "c_009"
+      ],
+      "spouses": [
+        "ext_024"
+      ]
+    }
+  },
+  {
+    "id": "ext_024",
+    "data": {
+      "fullName": "Hoàng Minh Phương",
+      "gender": "F",
+      "hometown": "Thái Bình",
+      "currentAddress": "Đà Nẵng",
+      "education": "",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_023"
+      ]
+    }
+  },
+  {
+    "id": "c_025",
+    "data": {
+      "fullName": "Lê Quốc Thu",
+      "gender": "F",
+      "hometown": "Huế",
+      "currentAddress": "Huế",
+      "education": "Cao đẳng",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "ext_012",
+        "c_011"
+      ],
+      "spouses": [
+        "ext_026"
+      ]
+    }
+  },
+  {
+    "id": "ext_026",
+    "data": {
+      "fullName": "Phạm Thị Hùng",
+      "gender": "M",
+      "hometown": "Hà Nội",
+      "currentAddress": "Thái Bình",
+      "education": "Trung học cơ sở",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_025"
+      ]
+    }
+  },
+  {
+    "id": "c_027",
+    "data": {
+      "fullName": "Lê Hữu Vy",
+      "gender": "F",
+      "hometown": "Huế",
+      "currentAddress": "Hải Phòng",
+      "education": "Trung học phổ thông",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 2
+    },
+    "rels": {
+      "parents": [
+        "ext_012",
+        "c_011"
+      ],
+      "spouses": [
+        "ext_028"
+      ]
+    }
+  },
+  {
+    "id": "ext_028",
+    "data": {
+      "fullName": "Võ Văn Dũng",
+      "gender": "M",
+      "hometown": "Nam Định",
+      "currentAddress": "Hà Nội",
+      "education": "",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_027"
+      ]
+    }
+  },
+  {
+    "id": "c_029",
+    "data": {
+      "fullName": "Lê Văn Nam",
+      "gender": "M",
+      "hometown": "Đà Nẵng",
+      "currentAddress": "Hải Phòng",
+      "education": "Cao đẳng",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 3
+    },
+    "rels": {
+      "parents": [
+        "ext_012",
+        "c_011"
+      ],
+      "spouses": [
+        "ext_030"
+      ]
+    }
+  },
+  {
+    "id": "ext_030",
+    "data": {
+      "fullName": "Đinh Thị Trang",
+      "gender": "F",
+      "hometown": "Hải Phòng",
+      "currentAddress": "Đà Nẵng",
+      "education": "Trung học cơ sở",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_029"
+      ]
+    }
+  },
+  {
+    "id": "c_031",
+    "data": {
+      "fullName": "Lê Minh Tuấn",
+      "gender": "M",
+      "hometown": "Hải Phòng",
+      "currentAddress": "TP. Hồ Chí Minh",
+      "education": "Thạc sĩ",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "ext_014",
+        "c_013"
+      ],
+      "spouses": [
+        "ext_032"
+      ]
+    }
+  },
+  {
+    "id": "ext_032",
+    "data": {
+      "fullName": "Vũ Hữu Yến",
+      "gender": "F",
+      "hometown": "Đà Nẵng",
+      "currentAddress": "Hà Nội",
+      "education": "Trung học phổ thông",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_031"
+      ]
+    }
+  },
+  {
+    "id": "c_033",
+    "data": {
+      "fullName": "Lê Ngọc Phương",
+      "gender": "F",
+      "hometown": "Nam Định",
+      "currentAddress": "Huế",
+      "education": "Cao đẳng",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 2
+    },
+    "rels": {
+      "parents": [
+        "ext_014",
+        "c_013"
+      ],
+      "spouses": [
+        "ext_034"
+      ]
+    }
+  },
+  {
+    "id": "ext_034",
+    "data": {
+      "fullName": "Trần Ngọc Thành",
+      "gender": "M",
+      "hometown": "Nam Định",
+      "currentAddress": "Đà Nẵng",
+      "education": "Trung học cơ sở",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 0
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "c_033"
+      ]
+    }
+  },
+  {
+    "id": "c_035",
+    "data": {
+      "fullName": "Lê Văn Châu",
+      "gender": "F",
+      "hometown": "TP. Hồ Chí Minh",
+      "currentAddress": "Đà Nẵng",
+      "education": "Trung học phổ thông",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "ext_016",
+        "c_015"
+      ],
+      "spouses": []
+    }
+  },
+  {
+    "id": "c_036",
+    "data": {
+      "fullName": "Lê Minh Lan",
+      "gender": "F",
+      "hometown": "Thái Bình",
+      "currentAddress": "TP. Hồ Chí Minh",
+      "education": "Cao đẳng",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 2
+    },
+    "rels": {
+      "parents": [
+        "ext_016",
+        "c_015"
+      ],
+      "spouses": []
+    }
+  },
+  {
+    "id": "c_037",
+    "data": {
+      "fullName": "Lê Ngọc Lan",
+      "gender": "F",
+      "hometown": "Thái Bình",
+      "currentAddress": "Hải Phòng",
+      "education": "Tiểu học",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "c_019",
+        "ext_020"
+      ],
+      "spouses": []
+    }
+  },
+  {
+    "id": "c_038",
+    "data": {
+      "fullName": "Lê Minh Mai",
+      "gender": "F",
+      "hometown": "Đà Nẵng",
+      "currentAddress": "TP. Hồ Chí Minh",
+      "education": "Tiểu học",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 2
+    },
+    "rels": {
+      "parents": [
+        "c_019",
+        "ext_020"
+      ],
+      "spouses": []
+    }
+  },
+  {
+    "id": "c_039",
+    "data": {
+      "fullName": "Lê Minh Linh",
+      "gender": "F",
+      "hometown": "Đà Nẵng",
+      "currentAddress": "Huế",
+      "education": "Thạc sĩ",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "ext_022",
+        "c_021"
+      ],
+      "spouses": []
+    }
+  },
+  {
+    "id": "c_040",
+    "data": {
+      "fullName": "Lê Minh Hạnh",
+      "gender": "F",
+      "hometown": "Nam Định",
+      "currentAddress": "Nam Định",
+      "education": "Trung học cơ sở",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "ext_026",
+        "c_025"
+      ],
+      "spouses": []
+    }
+  },
+  {
+    "id": "c_041",
+    "data": {
+      "fullName": "Lê Văn Lan",
+      "gender": "F",
+      "hometown": "Đà Nẵng",
+      "currentAddress": "Thái Bình",
+      "education": "Thạc sĩ",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "ext_028",
+        "c_027"
+      ],
+      "spouses": []
+    }
+  },
+  {
+    "id": "c_042",
+    "data": {
+      "fullName": "Lê Minh Lan",
+      "gender": "F",
+      "hometown": "Hà Nội",
+      "currentAddress": "Nam Định",
+      "education": "Thạc sĩ",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "c_029",
+        "ext_030"
+      ],
+      "spouses": []
+    }
+  },
+  {
+    "id": "c_043",
+    "data": {
+      "fullName": "Lê Văn Vy",
+      "gender": "F",
+      "hometown": "TP. Hồ Chí Minh",
+      "currentAddress": "Đà Nẵng",
+      "education": "Cao đẳng",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "c_031",
+        "ext_032"
+      ],
+      "spouses": []
+    }
+  },
+  {
+    "id": "c_044",
+    "data": {
+      "fullName": "Lê Hữu Dũng",
+      "gender": "M",
+      "hometown": "Đà Nẵng",
+      "currentAddress": "Thái Bình",
+      "education": "Trung học cơ sở",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 2
+    },
+    "rels": {
+      "parents": [
+        "c_031",
+        "ext_032"
+      ],
+      "spouses": []
+    }
+  },
+  {
+    "id": "c_045",
+    "data": {
+      "fullName": "Lê Quốc Tuấn",
+      "gender": "M",
+      "hometown": "Hải Phòng",
+      "currentAddress": "Huế",
+      "education": "Đại học",
+      "notes": "Dữ liệu mẫu",
+      "siblingIndex": 1
+    },
+    "rels": {
+      "parents": [
+        "ext_034",
+        "c_033"
+      ],
+      "spouses": []
+    }
+  }
+]
