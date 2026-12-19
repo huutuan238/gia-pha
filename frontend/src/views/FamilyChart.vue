@@ -20,7 +20,7 @@
       style="width: 100%; height: 900px; background-color: #8fa08f; color: #fff"
     ></div>
 
-    <!-- ================= SEARCH BOX =================
+    <!-- ================= SEARCH BOX ================
          Chỉ hiện khi KHÔNG ở chế độ isSearch — vì lúc đó trang cha
          (ví dụ trang tra cứu) sẽ tự vẽ ô tìm kiếm riêng và gọi
          focusPerson()/getSearchOptions() được expose bên dưới. -->
