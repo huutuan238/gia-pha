@@ -207,6 +207,13 @@
               </label>
             </div>
           </div>
+          <div class="field full" v-if="form.isDeceased">
+            <label>Vị trí phần mộ <span class="optional-hint">(copy link từ google maps)</span></label>
+            <input
+              v-model="form.graveLocation"
+              type="text"
+            />
+          </div>
           <div class="field full">
             <label>Ghi chú</label>
             <textarea v-model="form.notes" type="text" />
@@ -253,6 +260,11 @@
 </template>
 
 <style scoped>
+.optional-hint {
+  font-weight: 400;
+  font-size: 0.85em;
+  color: #888;
+}
 .date-part-input {
   width: 85px !important;
   flex: 0 0 auto;
@@ -337,7 +349,8 @@ function applyDeceasedStyling() {
   if (!chartEl.value) return;
   data.forEach((p) => {
     const d = p.data || {};
-    const isDeceased = !!(d.deathDay || d.deathMonth || d.deathYear);
+    const isDeceased =
+      d.isDeceased ?? !!(d.deathDay || d.deathMonth || d.deathYear);
     const wrapperEl = chartEl.value.querySelector(`[data-id="${p.id}"]`);
     if (!wrapperEl) return;
     const cardEl = wrapperEl.querySelector(".card") || wrapperEl;
@@ -569,6 +582,7 @@ const form = reactive({
   deathMonth: null,
   deathYear: null,
   deathIsLunar: true,
+  graveLocation: "",
   notes: "",
   education: "",
   hometown: "",
@@ -621,8 +635,10 @@ function attachYears(personData) {
     personData.years = `${personData.birthYear} - ${personData.deathYear}`;
   } else if (deathLabel) {
     personData.years = `${birthLabel || "?"} – ${deathLabel}`;
+  } else if (personData.isDeceased) {
+    personData.years = `${birthLabel || "?"} – (đã mất)`;
   } else {
-    personData.years = birthLabel; // còn sống (hoặc không rõ năm mất)
+    personData.years = birthLabel; // còn sống
   }
   return personData;
 }
@@ -648,6 +664,7 @@ function resetForm() {
   form.deathMonth = null;
   form.deathYear = null;
   form.deathIsLunar = true;
+  form.graveLocation = "";
   form.notes = "";
   form.education = "";
   form.hometown = "";
@@ -663,11 +680,13 @@ function fillForm(person) {
   form.birthMonth = d.birthMonth ?? null;
   form.birthYear = d.birthYear ?? null;
   form.birthIsLunar = !!d.birthIsLunar;
-  form.isDeceased = !!(d.deathDay || d.deathMonth || d.deathYear);
+  form.isDeceased =
+    d.isDeceased ?? !!(d.deathDay || d.deathMonth || d.deathYear);
   form.deathDay = d.deathDay ?? null;
   form.deathMonth = d.deathMonth ?? null;
   form.deathYear = d.deathYear ?? null;
   form.deathIsLunar = !!d.deathIsLunar || true;
+  form.graveLocation = d.graveLocation || "";
   form.notes = d.notes || "";
   form.education = d.education || "";
   form.hometown = d.hometown || "";
@@ -726,10 +745,12 @@ function buildDataFromForm() {
     birthYear: form.birthYear || null,
     birthIsLunar: form.birthIsLunar,
     siblingIndex: form.siblingIndex === "" ? null : Number(form.siblingIndex),
+    isDeceased: form.isDeceased,
     deathDay: form.isDeceased ? form.deathDay || null : null,
     deathMonth: form.isDeceased ? form.deathMonth || null : null,
     deathYear: form.isDeceased ? form.deathYear || null : null,
     deathIsLunar: form.isDeceased ? form.deathIsLunar : false,
+    graveLocation: form.isDeceased ? form.graveLocation.trim() || null : null,
     notes: form.notes,
     education: form.education,
     hometown: form.hometown,

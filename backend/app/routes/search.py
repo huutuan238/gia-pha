@@ -44,7 +44,11 @@ from collections import deque
 
 
 def _is_deceased(p):
-    return bool(p.death_day or p.death_month or p.death_year)
+    # Cờ is_deceased là nguồn chính (đã mất kể cả khi không biết ngày mất).
+    # Ngày mất vẫn được xét để tương thích với dữ liệu cũ.
+    return bool(
+        p.is_deceased or p.death_day or p.death_month or p.death_year
+    )
 
 
 @search_bp.route("/person", methods=["GET"])

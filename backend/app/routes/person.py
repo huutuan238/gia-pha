@@ -44,6 +44,9 @@ def add_person():
         death_month=data.get("deathMonth") or None,
         death_year=data.get("deathYear") or None,
         death_is_lunar=bool(data.get("deathIsLunar", False)),
+        is_deceased=bool(data.get("isDeceased", False)),
+        # ================== VỊ TRÍ MỘ (không bắt buộc) ==================
+        grave_location=data.get("graveLocation") or None,
     )
 
     try:
@@ -118,6 +121,8 @@ def update_person(person_id):
         person.death_month = data.get("deathMonth") or None
         person.death_year = data.get("deathYear") or None
         person.death_is_lunar = bool(data.get("deathIsLunar", False))
+        person.is_deceased = bool(data.get("isDeceased", False))
+        person.grave_location = data.get("graveLocation") or None
 
         db.session.commit()
 
