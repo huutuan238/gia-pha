@@ -3,13 +3,17 @@
 Khác với seed.py/seed_chi_1_3.py: script này tự tạo family và user cần thiết
 nếu chưa có, và chỉ tạo quan hệ SPOUSE một lần cho mỗi cặp vợ chồng.
 
-Chạy: python seed_sample.py
+Chạy:
+    python seed_sample.py            # lần đầu
+    python seed_sample.py --reset    # xóa dữ liệu mẫu cũ rồi nạp lại
 Tài khoản tạo sẵn: username=sample_admin, password=sample123
 """
+import argparse
 import json
 import uuid
 from pathlib import Path
 
+from sqlalchemy import or_
 from werkzeug.security import generate_password_hash
 
 from app import create_app
@@ -44,13 +48,49 @@ def ensure_prerequisites():
     db.session.flush()
 
 
-def seed_sample():
+def reset_sample_data(sample_ids):
+    """Xóa quan hệ và người của dữ liệu mẫu (không đụng dữ liệu khác)."""
+    Relationship.query.filter(
+        or_(
+            Relationship.person_id.in_(sample_ids),
+            Relationship.related_person_id.in_(sample_ids),
+        )
+    ).delete(synchronize_session=False)
+    Person.query.filter(Person.family_id == SAMPLE_FAMILY_ID).delete(
+        synchronize_session=False
+    )
+    db.session.flush()
+
+
+def seed_sample(reset=False):
     with app.app_context():
         file_path = Path(__file__).parent / "data" / "sample_family.json"
         with open(file_path, encoding="utf-8") as f:
             persons = json.load(f)
+        sample_ids = [body["id"] for body in persons]
+
+        already_seeded = Person.query.filter(
+            Person.family_id == SAMPLE_FAMILY_ID
+        ).count()
+        if already_seeded and not reset:
+            print(
+                f"Dữ liệu mẫu đã có {already_seeded} người. "
+                "Chạy lại với --reset để nạp lại, hoặc bỏ qua."
+            )
+            return
+
+        # Id đã tồn tại thuộc family khác -> dừng, tránh ghi đè dữ liệu thật
+        conflict = Person.query.filter(
+            Person.id.in_(sample_ids),
+            Person.family_id != SAMPLE_FAMILY_ID,
+        ).count()
+        if conflict:
+            print(f"Dừng: {conflict} id mẫu đã tồn tại ở family khác.")
+            return
 
         try:
+            if reset:
+                reset_sample_data(sample_ids)
             ensure_prerequisites()
 
             for body in persons:
@@ -110,4 +150,9 @@ def seed_sample():
 
 
 if __name__ == "__main__":
-    seed_sample()
+    parser = argparse.ArgumentParser(description="Seed dữ liệu gia phả mẫu")
+    parser.add_argument(
+        "--reset", action="store_true", help="xóa dữ liệu mẫu cũ rồi nạp lại"
+    )
+    args = parser.parse_args()
+    seed_sample(reset=args.reset)

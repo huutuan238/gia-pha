@@ -23,12 +23,15 @@ class Person(db.Model):
 
     hometown = db.Column(db.String(255))
     current_address = db.Column(db.String(255))
+    grave_location = db.Column(db.String(255), nullable=True)
 
     # ================== NGÀY MẤT / NGÀY GIỖ (tương tự, có thể chỉ rõ 1 phần) ==================
     death_day = db.Column(db.SmallInteger, nullable=True)
     death_month = db.Column(db.SmallInteger, nullable=True)
     death_year = db.Column(db.SmallInteger, nullable=True)
     death_is_lunar = db.Column(db.Boolean, nullable=False, server_default="false")
+    # Đánh dấu đã mất, độc lập với việc có biết ngày mất hay không
+    is_deceased = db.Column(db.Boolean, nullable=False, server_default="false")
 
     avatar = db.Column(db.Text)
     gender = db.Column(db.String(1))
@@ -94,9 +97,11 @@ class Person(db.Model):
             "deathMonth": self.death_month,
             "deathYear": self.death_year,
             "deathIsLunar": self.death_is_lunar,
+            "isDeceased": self.is_deceased,
             "avatar": self.avatar,
             "hometown": self.hometown,
             "currentAddress": self.current_address,
+            "graveLocation": self.grave_location,
             "gender": self.gender,
             "education": self.education,
             "notes": self.notes,
